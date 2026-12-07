@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Overload Privacy policy — SoftPin</title><meta name="description" content="What the Overload game stores, sends and shares, and how to control it."><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/styles.css"></head><body><header class="header"><nav class="container nav"><a class="logo" href="index.html"><img class="logo-mark" src="assets/logo-mark.svg" alt="" width="38" height="38"><span>softpin<span class="logo-dot">.</span></span></a><div class="nav-center"><a href="polarity.html">Polarity</a><a href="support.html">Support</a></div><a class="nav-cta" href="index.html">← Home</a></nav></header><main class="container legal">
+<p class="eyebrow">Legal · Overload</p>
+<h1>Overload<br><em>Privacy.</em></h1>
+<p class="updated">Last updated: 7 December 2026</p>
+<p>Overload ("the game") is published by SoftPin s.r.o. ("we"), who is responsible for the data described here (the "controller" under the GDPR). Contact: <a href="mailto:support@softpin.space">support@softpin.space</a>.</p>
+
+<h2>What the game stores on your device</h2>
+<p>Your progress, settings, stars, Cells, Solder, cosmetics, purchases, statistics, achievements, streaks and any unfinished run are stored on your device, with up to three backup copies of your save. Deleting the game deletes them, unless they are also in your cloud save (below).</p>
+
+<h2>Cloud save</h2>
+<p>If you are signed in to Google Play Games (Android) or Game Center (iPhone), the game keeps a copy of your save in your own saved games there, so your progress follows you to another device. The saved game is stored by Google or Apple under their privacy policies, in your account. We cannot read it. "Delete account" in Settings empties it; you can also delete it from Play Games or from your iCloud settings.</p>
+
+<h2>Your game account</h2>
+<p>The game creates an account for you in Firebase Authentication, our login service from Google, so that your rankings and duels can be told apart from other players'. Until you sign in it is anonymous: an identifier made for this installation of the game. When you sign in to Google Play Games or Game Center, it is linked to that account, so it is the same on every device you sign in on.</p>
+
+<h2>Rankings, duels and shared boards</h2>
+<p>The game's own rankings (the Daily, the Daily Run, the Daily Circuit, the Weekly Gauntlet and the season), duels and, where the game offers them, community challenges are kept in our Firebase project (Google Cloud Firestore), so players on Android and iPhone share them. When you play these modes, the game stores:</p>
+<ul>
+<li>your player name: your Google Play Games or Game Center name if you are signed in, otherwise "Guest" and four characters of your game account's identifier</li>
+<li>your look: the picture, frame, mascot outfit, board theme and bulb you chose in the game</li>
+<li>your scores and times, and the moves or circuits behind them, so the score can be checked</li>
+<li>while you are signed in, your Google Play Games or Game Center player id on your season row, so your friends there can find your row</li>
+<li>for duels: both players' names, looks, scores and circuits, under the duel's code</li>
+<li>for community challenges: the boards you publish with their titles and your solution, and the plays, likes, difficulty votes and reports you give other players' boards</li>
+<li>the players you follow</li>
+</ul>
+<p>Other signed-in players see the names, looks, scores and places in the rankings, as on any leaderboard. Results of daily and weekly boards are deleted 45 days after the board ends; each board's top 50 (name, look and score) stays as its record. Season rows, duels, published challenges and follows are kept until you delete your account.</p>
+
+<h2>Checking scores</h2>
+<p>To keep the rankings fair, a program we run replays each submitted score with the game's own rules and marks it as checked, or removes it and records why. It runs on GitHub Actions (GitHub, Inc.) and reads and writes our Firebase project for this purpose only.</p>
+
+<h2>Purchases</h2>
+<p>Purchases are processed by Google Play or the App Store. We do not receive your payment details. When you buy Cells, the starter pack or Overload Plus, the game stores the store's confirmation under your game account: the product, the purchase token, the order or transaction number and the platform. We use it to check with Google or Apple that the purchase is valid and was not refunded, and to keep Overload Plus active on your devices. It is deleted when you delete your account.</p>
+
+<h2>Play statistics</h2>
+<p>Only if you allow it on the privacy screen at the first launch or in Settings, "Ad choices", the game sends play statistics to Google Analytics for Firebase, to learn how the game is played and tune its difficulty. Nothing is sent before you answer. They include:</p>
+<ul>
+<li>game events: levels and runs started and ended (mode, level, moves, stars, result, time), the first steps of the tutorial, parts placed, rewards and shop items picked, streaks, season pass tiers claimed, items bought, rewarded and break ads shown, and feedback sent (its tags and length, not its text)</li>
+<li>device and app information: device model, operating system, app version, language, and approximate country derived from your IP address</li>
+<li>an identifier Firebase creates for this installation of the game, at random</li>
+</ul>
+<p>They do not include your name, email address, contacts, your player id or your device's advertising identifier, and they are not used for advertising. Google processes them for us as a service provider. They are kept for up to 14 months and then deleted. You can turn them off at any time in Settings, "Ad choices"; nothing more is sent after that.</p>
+
+<h2>Crash reports</h2>
+<p>If the game runs into an error or crashes, unless you turned crash reports off, it sends a report to Firebase Crashlytics so we can find and fix it. A report holds the error and where in the game's code it happened, the app version and build, the device model, the operating system and its version, the run's seed, the last steps you took in the game, and an identifier Crashlytics creates for this installation, at random. It holds no name, email address, contacts or player id. Crash reports are deleted after 90 days.</p>
+<p>You can turn crash reports off at any time in Settings, "Ad choices", "Crash reports". Nothing more is sent after that, and reports not yet sent are deleted on the device.</p>
+
+<h2>Protecting the game's services</h2>
+<p>The game asks Google Play Integrity (Android) or Apple App Attest (iPhone), through Firebase App Check, to confirm that requests to our Firebase project come from a genuine copy of the game. This sends Google or Apple information about the app and the device's integrity, not about you.</p>
+
+<h2>Feedback</h2>
+<p>The feedback form sends us your message and the tags you picked, with the app version and build, the device model and operating system, the language, your game account's identifier, your Google Play Games or Game Center player id if you are signed in, and the board you were playing and the run's seed, if any. We use it only to improve the game. It is stored in our Firebase project and deleted after a year.</p>
+
+<h2>Game settings</h2>
+<p>The game downloads its settings (prices, rewards, levels and the season calendar, for example) from Firebase Remote Config, so we can adjust them without an update. For this, Google receives your IP address and the identifier Firebase creates for this installation. Some players may get slightly different settings, to test which work better.</p>
+
+<h2>Advertising</h2>
+<p>The game shows two kinds of ads: rewarded ads, only when you choose to watch one for the reward its button names, and now and then a short break ad on the way out of a casual board. "No forced ads" and Overload Plus turn break ads off. Ads are served by Google AdMob, which can pass a request to the ad networks AppLovin, Mintegral and Unity Ads to compete for it. All ads are limited to content suitable for teens. To serve and measure ads, Google and these networks may collect:</p>
+<ul>
+<li>your device's advertising identifier (Advertising ID on Android, IDFA on iOS)</li>
+<li>your approximate location from your IP address</li>
+<li>device information such as model, operating system and language</li>
+<li>information about the ads you see and tap</li>
+</ul>
+<p>In the EEA, the UK and Switzerland the game asks for your consent through Google's consent form before any ad is requested, and lists the ad networks there. You can change your choice at any time in Settings, "Ad privacy options". Elsewhere, ads are personalised only if "Personalised ads" is on in Settings, "Ad choices". On iOS the game asks for permission to track through Apple's prompt; if you decline, you still see ads, but they are not personalised. You can also reset or delete the advertising identifier in your device settings.</p>
+<p>The networks' own policies: Google (<a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>), AppLovin (<a href="https://www.applovin.com/privacy/" rel="noopener">applovin.com/privacy</a>), Mintegral (<a href="https://www.mintegral.com/en/privacy" rel="noopener">mintegral.com/en/privacy</a>) and Unity (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">unity.com/legal/game-player-and-app-user-privacy-policy</a>).</p>
+
+<h2>Google Play Games and Game Center</h2>
+<p>If you are signed in, your achievements and your best scores (deepest floor, campaign stars, highest Heat and season points) are sent to Google Play Games or Apple Game Center, under their own privacy policies. The game reads your friends list there to show your friends' rankings; we do not store it.</p>
+
+<h2>Notifications</h2>
+<p>If you turn on daily reset and streak alerts, they are scheduled on your device. No data leaves the device for this.</p>
+
+<h2>Why we use this data (legal bases)</h2>
+<p>Under the GDPR and the UK GDPR:</p>
+<ul>
+<li>the game account, cloud save, rankings, duels, community challenges, purchases and their checks are needed to provide what you asked for (performance of a contract)</li>
+<li>crash reports, score checks, App Check, Remote Config and feedback are based on our legitimate interest in keeping the game working, fair, secure and improving; you can object at any time by turning crash reports off in Settings or by writing to us</li>
+<li>play statistics are based on your consent, which you can withdraw in "Ad choices"</li>
+<li>personalised ads in the EEA, the UK and Switzerland are based on your consent, which you can withdraw in "Ad privacy options"</li>
+</ul>
+
+<h2>Where the data is processed</h2>
+<p>Google, Apple, GitHub, the ad networks and their service providers may process this data outside your country, including in the United States. Where they do, they rely on the EU-U.S. Data Privacy Framework or the European Commission's standard contractual clauses.</p>
+
+<h2>Children</h2>
+<p>The game is not directed at children under 13 (under 16 where local law sets that age) and does not knowingly collect personal information from them. If you believe a child has used the game's online features or sent us feedback, write to <a href="mailto:support@softpin.space">support@softpin.space</a> and we will delete it.</p>
+
+<h2>Deleting your data</h2>
+<p>Settings, "Delete account" deletes your save on the device, empties your cloud save, deletes your rows on every ranking, your duels, your published challenges, your plays, votes and reports, the players you follow, your purchase confirmations and your game account. Your name leaves the ranking records within a day. To have feedback or crash reports deleted sooner, or to delete your data without the game, see <a href="overload-delete-account.html">Delete your Overload data</a>.</p>
+
+<h2>Your rights</h2>
+<p>Wherever you live you can ask us what we hold about you, and ask us to correct or delete it, by writing to <a href="mailto:support@softpin.space">support@softpin.space</a>.</p>
+<p>If you are in the EEA, the UK or Switzerland, you also have the right to restrict or object to processing, to data portability, to withdraw consent at any time (without affecting earlier processing), and to complain to your data protection authority. Ours is the Office for Personal Data Protection of the Slovak Republic.</p>
+<p>If you live in a US state with a consumer privacy law (such as California, Virginia, Colorado or Connecticut): we do not sell your personal information for money. Ads may use your device's advertising identifier, which some of these laws count as "sharing" for targeted advertising. You can opt out by turning off "Personalised ads" in Settings, "Ad choices", or ad personalisation in your device settings. We do not treat you differently for using these rights.</p>
+
+<h2>Changes</h2>
+<p>We will post changes to this policy here and update the date above.</p>
+
+<h2>Contact</h2>
+<p>SoftPin s.r.o., Ventúrska 277/16, 811 01 Bratislava, Slovakia, <a href="mailto:support@softpin.space">support@softpin.space</a></p>
+</main><footer class="footer"><div class="container footer-grid"><div><a class="logo" href="index.html"><img class="logo-mark" src="assets/logo-mark.svg" alt="" width="38" height="38"><span>softpin<span class="logo-dot">.</span></span></a><p>Digital products, engineered differently.</p></div><div class="footer-links"><a href="polarity.html">Polarity</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="mailto:hello@softpin.space">Contact</a></div><div class="footer-legal"><strong>SoftPin s.r.o.</strong><span>Company ID: 56267266</span><span>© 2026 SoftPin</span></div></div></footer><script src="js/main.js"></script></body></html>
